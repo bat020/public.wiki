@@ -1,7 +1,7 @@
 # Group, Category, Subject
 
 _An English translation of Alain Badiou's 1998 essay_ Group, catégorie, sujet  
-_(chapter 13 of_ Court traité d'ontologie transitoire _)_
+[_chapter 13 of_ Court traité d'ontologie transitoire]
 
 We first recall what a group is: an algebraic structure omnipresent across science – including the human sciences, for instance Lévi-Strauss's efforts to codify kinship relations as permutation groups.
 
