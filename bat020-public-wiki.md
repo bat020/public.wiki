@@ -1,4 +1,4 @@
-# Group, category, subject
+# Group, Category, Subject
 
 ## An English translation of Alain Badiou's 1998 essay _Group, catégorie, sujet_ (chapter 13 of _Court traité d'ontologie transitoire_).
 
