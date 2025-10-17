@@ -1,6 +1,7 @@
 # Group, Category, Subject
 
-_An English translation of Alain Badiou's essay_ Group, catégorie, sujet  
+_An English translation of Alain Badiou's essay_ Group, catégorie, sujet
+
 [_chapter 13 of_ Court traité d'ontologie transitoire, _Éditions du Seuil 1998_]
 
 ***
