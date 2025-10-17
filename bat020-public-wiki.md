@@ -3,6 +3,8 @@
 _An English translation of Alain Badiou's essay_ Group, catégorie, sujet  
 [_chapter 13 of_ Court traité d'ontologie transitoire, _Éditions du Seuil 1998_]
 
+***
+
 We first recall what a group is: an algebraic structure omnipresent across science – including the human sciences, for instance Lévi-Strauss's efforts to codify kinship relations as permutation groups.
 
 A group is a set equipped with an operation, which we denote **+**, that has three properties:
