@@ -9,7 +9,7 @@ We first recall what a group is: an algebraic structure omnipresent across scien
 
 A group is a set equipped with an operation, which we denote **+**, that has three properties:
 
-1. It is associative. This just means that if you affix an element **b** to an element **c**, and then affix an element **a** to the result, you obtain the same result as when you take the element **c** alone and affix it to the sum of **a** and **b**. This is written:
+1: It is associative. This just means that if you affix an element **b** to an element **c**, and then affix an element **a** to the result, you obtain the same result as when you take the element **c** alone and affix it to the sum of **a** and **b**. This is written:
 
 > **a + (b + c) = (a + b) + c**
 
