@@ -15,3 +15,9 @@ A group is a set equipped with an operation, which we denote **+**, that has thr
 > **a + (b + c) = (a + b) + c**
 
 Associativity guarantees that the combined sum **a + b + c** is indifferent to the temporal order of the operational acts, providing one holds on to the literal succession as such, ie the spatial order of marks. Whether you start by calculation **b + c** and then affix **a** on the _left_, or you start by calculating **a + b** and then affix **c** on the _right_ – associativity says that the results will be the same.
+
+2: A neutral element exists, ie an element **e** of the underlying set such that for _any_ element **a** we have:
+
+> **e + a = a = a + e**
+
+The existence of a neutral element – one such that **e + a = a = a + e** for whatever element **a** of the group, singularises a pure and simple null action within the operational field, one that lets be what there is, despite its mark. Adding **e** to any element gives us back that element, as if nothing had happened. We recall that zero added to an integer gives back that integer. Zero is thus the neutral element in the group of integers.
