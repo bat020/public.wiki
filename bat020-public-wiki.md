@@ -27,3 +27,5 @@ The existence of a neutral element – one such that **e + a = a = a + e** for w
 > **a' + a = e = a + a'**
 
 We can see that the negative number -4 is such an inverse, since it gives 0 when added to +4.
+
+More generally, the existence of inverses inscribes a kind of classical symmetry within the operational field, whose central point is simply the null action (the neutral element). However "large" **a** is, however "far" it lives from the neutral element **e**, there is always this **a'**, situated in a way at the other extremity of the space of marks, whose operational effect is to tie down the element **a** to the domain's effectless centre of gravity.
