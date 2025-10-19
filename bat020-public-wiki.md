@@ -24,6 +24,6 @@ The existence of a neutral element – one such that **e + a = a = a + e** for w
 
 3: For every element **a** there exists an element **a'** of the group that gives the neutral element when added to **a**. We call **a'** the inverse of **a**, and its formula is this:
 
-> ** a' + a = e = a + a'
+> **a' + a = e = a + a'**
 
 We can see that the negative number -4 is such as inverse, since it gives 0 when added to +4.
