@@ -26,4 +26,4 @@ The existence of a neutral element – one such that **e + a = a = a + e** for w
 
 > **a' + a = e = a + a'**
 
-We can see that the negative number -4 is such as inverse, since it gives 0 when added to +4.
+We can see that the negative number -4 is such an inverse, since it gives 0 when added to +4.
