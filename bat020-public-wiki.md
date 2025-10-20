@@ -37,3 +37,7 @@ But the deepest essence of group structure, which legitimates its omnipresence, 
 Let us say that a fundamental concept in algebra (and this is not necessarily the case for a fundamental concept in topology) is more encumbered than illuminated by the mention of an underlying set. In fact it is the operational act and its major properties (detemporalisation, nullity, symmetry) that matter – the multiplicity of marks is a mere mediation.
 
 ***
+
+In fact the directly categorical definition of a group is the only way of revealing its essence, which the set theoretic machinery thickens and obscures.
+
+It is all quite natural. Categorical thinking, as we have already underlined, is essentially logical not and ontological. In other words it is not a proposition about the universe, but an ordered description of possible universes. For what is an algebraic structure apart from a fixed definition of possible operations?
