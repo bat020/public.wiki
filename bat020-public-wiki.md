@@ -20,7 +20,7 @@ Associativity guarantees that the combined sum **a + b + c** is indifferent to t
 
 > **e + a = a = a + e**
 
-The existence of a neutral element – one such that **e + a = a = a + e** for whichever element **a**, singularises a pure and simple null action within the operational field, one that leaves be what there is, despite its mark. Adding **e** to any element gives us back that element, as if nothing had happened. We recall that zero added to an integer gives back that integer. Zero is thus the neutral element in the group of integers.
+The existence of a neutral element – one such that **e + a = a = a + e** for whichever element **a**, singularises a pure and simple _null action_ within the operational field, one that leaves be what there is, despite its mark. Adding **e** to any element gives us back that element, as if nothing had happened. We recall that zero added to an integer gives back that integer. Zero is thus the neutral element in the group of integers.
 
 3: For every element **a** there exists an element **a'** of the group that gives the neutral element when added to **a**. We call **a'** the inverse of **a**, and its formula is this:
 
