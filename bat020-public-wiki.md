@@ -34,6 +34,6 @@ The three great operational properties that define a group structure (associativ
 
 But the deepest essence of group structure, which legitimates its omnipresence, is not yet reached by these operational definitions. They remain too tied to the idea of elements as passive objects which the operations operate "upon". Technically, what this means is we presuppose a set of terms (**a**, **b**, **c** etc) as a kind of background concept, quite separate in its being from the operation (**+**). This pure multiplicity as such does not touch on the group operation, which is the truly significant aspect of the concept.
 
-Let us say that a fundamental concept in algebra (and this is not necessarily the case for a fundamental concept in topology) is more encumbered than illuminated by the mention of an underlying set. In fact it is the operational act and its major properties (detemporalisation, nullity, symmetry) that matters – the multiplicity of marks is a mere mediation.
+Let us say that a fundamental concept in algebra (and this is not necessarily the case for a fundamental concept in topology) is more encumbered than illuminated by the mention of an underlying set. In fact it is the operational act and its major properties (detemporalisation, nullity, symmetry) that matter – the multiplicity of marks is a mere mediation.
 
 ***
