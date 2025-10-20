@@ -32,4 +32,5 @@ More generally, the existence of inverses inscribes a kind of classical symmetry
 
 The three great operational properties that define a group structure (associativity, neutral element, inverses) respectively demonstrate the submission of operational acts to literal order, to the one of the null act, and to symmetry in general. This structure is thus a sort of rudimentary matrix of what algebra offers up to thought.
 
-But the deepest essence of the group, that which legitimates its omnipresence, is not yet attained by these operational definitions. They are too tied to the idea of elements as passive objects "upon which" the operations operate.
+But the deepest essence of group structure, which legitimates its omnipresence, is not yet reached by these operational definitions. They remain too tied to the idea of elements as passive objects which the operations operate "upon". Technically speaking, what this means is we presuppose a set of terms (**a**, **b**, **c** etc) as a kind of background concept, whose being is quite separate from that of the operation (**+**), which is the truly significant aspect of the group.
+
