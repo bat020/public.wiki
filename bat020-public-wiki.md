@@ -6,7 +6,7 @@ _An English translation of Alain Badiou's essay_ Group, catégorie, sujet
 
 ***
 
-We first recall what a group is: an algebraic structure omnipresent across science – including the human sciences, for instance Lévi-Strauss's efforts to codify kinship relations as permutation groups.
+Let us first recall what a group is: an algebraic structure omnipresent across science – including the human sciences, for instance Lévi-Strauss's efforts to codify kinship relations as permutation groups.
 
 A group is a set equipped with an operation, which we denote **+**, that has three properties:
 
@@ -14,13 +14,13 @@ A group is a set equipped with an operation, which we denote **+**, that has thr
 
 > **a + (b + c) = (a + b) + c**
 
-Associativity guarantees that the combined sum **a + b + c** is indifferent to the temporal order of the operational acts, providing one holds on to the literal succession as such, ie the spatial order of marks. Whether you start by calculation **b + c** and then affix **a** on the _left_, or you start by calculating **a + b** and then affix **c** on the _right_ – associativity says that the results will be the same.
+Associativity guarantees that the combined sum **a + b + c** is indifferent to the temporal order of the operational acts, providing one holds on to the literal succession as such, ie the spatial order of marks. Whether you start by calculating **b + c** and then affix **a** on the _left_, or you start by calculating **a + b** and then affix **c** on the _right_ – associativity guarantees that the results will be the same.
 
 2: A neutral element exists, ie an element **e** of the underlying set such that for _any_ element **a** we have:
 
 > **e + a = a = a + e**
 
-The existence of a neutral element – one such that **e + a = a = a + e** for whatever element **a** of the group, singularises a pure and simple null action within the operational field, one that lets be what there is, despite its mark. Adding **e** to any element gives us back that element, as if nothing had happened. We recall that zero added to an integer gives back that integer. Zero is thus the neutral element in the group of integers.
+The existence of a neutral element – one such that **e + a = a = a + e** for whichever element **a**, singularises a pure and simple null action within the operational field, one that leaves be what there is, despite its mark. Adding **e** to any element gives us back that element, as if nothing had happened. We recall that zero added to an integer gives back that integer. Zero is thus the neutral element in the group of integers.
 
 3: For every element **a** there exists an element **a'** of the group that gives the neutral element when added to **a**. We call **a'** the inverse of **a**, and its formula is this:
 
@@ -28,4 +28,7 @@ The existence of a neutral element – one such that **e + a = a = a + e** for w
 
 We can see that the negative number -4 is such an inverse, since it gives 0 when added to +4.
 
-More generally, the existence of inverses inscribes a kind of classical symmetry within the operational field, whose central point is precisely the null action (the neutral element). However "large" **a** might be, however "far away" it is placed from the neutral element **e**, there is always this **a'**, situated so to speak at the other extremity of the space of marks, whose operational effect is to return **a** to **e**, the effect-less centre of gravity of the domain. And the neutral element **e** must necessarily be its own inverse (**e + e = e**), further stabilising it as the inertial centre of a symmetric domain. 
+More generally, the existence of inverses inscribes a kind of classical symmetry within the operational field, whose central point is precisely the null action (the neutral element). However "large" **a** might be, however "far away" it is placed from the neutral element **e**, there is always this **a'**, situated so to speak at the other extremity of the space of marks, whose operational effect is to return **a** to **e**, the effect-less centre of gravity of the domain. And the neutral element **e** must necessarily be its own inverse (**e + e = e**), which further stabilises it as the inertial centre of a symmetric domain.
+
+The three great operational properties that define a group structure (associativity, neutral element, inverses) respectively demonstrate the submission of operational acts to literal order, the one of the null act, and to symmetry in general. This structure is thus a sort of elementary matrix of what algebra offers up to thought.
+
